@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>AgoodShop</title>
+</head>
+<body>
+    <!-- Header -->
+    <header class="text-center py-4 bg-light border-bottom mb-4">
+        <h1 class="fw-bold text-primary">AgoodShop</h1>
+    </header>
+
+    <!-- Contenedor principal -->
+    <div id="contenedor" class="d-flex flex-row mt-4 container">
+        <!-- Tabla de productos -->
+        <div id="contenedorTabla" class="flex-grow-1 me-3">
+            <table class="table table-hover table-striped align-middle" id="tablaProductos">
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Cantidad</th>
+                        <th>Pr. Unidad</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody id="cuerpoTabla"></tbody>
+            </table>
+        </div>
+
+        <!-- Carrito -->
+        <div id="contenedorCarrito" class="card" style="width: 300px; background-color: rgb(224,224,224);">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0">Carrito</h5>
+            </div>
+            <div class="card-body">
+                <div id="productosCarrito" class="mb-3">
+                    <!-- Productos añadidos al carrito -->
+                </div>
+                <div id="contenedorTotal" class="d-flex justify-content-between border-top pt-3">
+                    <span class="fw-bold">TOTAL</span>
+                    <span id="totalFinal" class="fs-5 fw-semibold">0€</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="./scripts.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+</html>
